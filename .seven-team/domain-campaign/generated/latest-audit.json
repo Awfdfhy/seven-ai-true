@@ -2,9 +2,7 @@
   "schemaVersion": 1,
   "domains": 30,
   "ready": 0,
-  "missing": [
-    "D22_PROTOCOLS_INTEROP"
-  ],
+  "missing": [],
   "insufficient": [
     "D01_CHAT_CORE",
     "D02_MEMORY_CONTEXT",
@@ -41,8 +39,8 @@
     {
       "id": "D01_CHAT_CORE",
       "status": "INSUFFICIENT",
-      "urls": 17,
-      "primaryTagged": 23,
+      "urls": 75,
+      "primaryTagged": 88,
       "target": 10,
       "owners": [
         "B01",
@@ -52,8 +50,8 @@
     {
       "id": "D02_MEMORY_CONTEXT",
       "status": "INSUFFICIENT",
-      "urls": 140,
-      "primaryTagged": 283,
+      "urls": 147,
+      "primaryTagged": 348,
       "target": 20,
       "owners": [
         "A06",
@@ -67,8 +65,8 @@
     {
       "id": "D03_TOOLS_CAPABILITY",
       "status": "INSUFFICIENT",
-      "urls": 130,
-      "primaryTagged": 292,
+      "urls": 136,
+      "primaryTagged": 357,
       "target": 20,
       "owners": [
         "A04",
@@ -82,8 +80,8 @@
     {
       "id": "D04_CODING_SYSTEM",
       "status": "INSUFFICIENT",
-      "urls": 96,
-      "primaryTagged": 85,
+      "urls": 100,
+      "primaryTagged": 124,
       "target": 12,
       "owners": [
         "B06",
@@ -93,8 +91,8 @@
     {
       "id": "D05_SELF_DEVELOPMENT",
       "status": "INSUFFICIENT",
-      "urls": 43,
-      "primaryTagged": 53,
+      "urls": 45,
+      "primaryTagged": 92,
       "target": 12,
       "owners": [
         "B06",
@@ -126,8 +124,8 @@
     {
       "id": "D08_MODEL_ROUTING",
       "status": "INSUFFICIENT",
-      "urls": 42,
-      "primaryTagged": 38,
+      "urls": 49,
+      "primaryTagged": 70,
       "target": 10,
       "owners": [
         "A05",
@@ -214,8 +212,8 @@
     {
       "id": "D16_NETWORK_RESILIENCE",
       "status": "INSUFFICIENT",
-      "urls": 39,
-      "primaryTagged": 35,
+      "urls": 57,
+      "primaryTagged": 67,
       "target": 8,
       "owners": [
         "B07",
@@ -247,8 +245,8 @@
     {
       "id": "D19_AGENT_ORCHESTRATION",
       "status": "INSUFFICIENT",
-      "urls": 83,
-      "primaryTagged": 84,
+      "urls": 96,
+      "primaryTagged": 149,
       "target": 10,
       "owners": [
         "B10",
@@ -269,8 +267,8 @@
     {
       "id": "D21_OBSERVABILITY_WORLD_MODEL",
       "status": "INSUFFICIENT",
-      "urls": 42,
-      "primaryTagged": 38,
+      "urls": 102,
+      "primaryTagged": 103,
       "target": 8,
       "owners": [
         "A04",
@@ -280,8 +278,8 @@
     {
       "id": "D22_PROTOCOLS_INTEROP",
       "status": "INSUFFICIENT",
-      "urls": 5,
-      "primaryTagged": 5,
+      "urls": 81,
+      "primaryTagged": 104,
       "target": 10,
       "owners": [
         "A04",
@@ -324,8 +322,8 @@
     {
       "id": "D26_SETTINGS_CONTROLS",
       "status": "INSUFFICIENT",
-      "urls": 21,
-      "primaryTagged": 39,
+      "urls": 43,
+      "primaryTagged": 71,
       "target": 6,
       "owners": [
         "A05",
@@ -346,8 +344,8 @@
     {
       "id": "D28_LOCAL_INTELLIGENCE",
       "status": "INSUFFICIENT",
-      "urls": 42,
-      "primaryTagged": 38,
+      "urls": 49,
+      "primaryTagged": 70,
       "target": 8,
       "owners": [
         "A05",
