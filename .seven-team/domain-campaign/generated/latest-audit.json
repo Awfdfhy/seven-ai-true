@@ -40,7 +40,7 @@
       "id": "D01_CHAT_CORE",
       "status": "INSUFFICIENT",
       "urls": 75,
-      "primaryTagged": 88,
+      "primaryTagged": 83,
       "target": 10,
       "owners": [
         "B01",
@@ -50,8 +50,8 @@
     {
       "id": "D02_MEMORY_CONTEXT",
       "status": "INSUFFICIENT",
-      "urls": 147,
-      "primaryTagged": 348,
+      "urls": 146,
+      "primaryTagged": 341,
       "target": 20,
       "owners": [
         "A06",
@@ -66,7 +66,7 @@
       "id": "D03_TOOLS_CAPABILITY",
       "status": "INSUFFICIENT",
       "urls": 136,
-      "primaryTagged": 357,
+      "primaryTagged": 352,
       "target": 20,
       "owners": [
         "A04",
@@ -81,7 +81,7 @@
       "id": "D04_CODING_SYSTEM",
       "status": "INSUFFICIENT",
       "urls": 100,
-      "primaryTagged": 124,
+      "primaryTagged": 119,
       "target": 12,
       "owners": [
         "B06",
@@ -92,7 +92,7 @@
       "id": "D05_SELF_DEVELOPMENT",
       "status": "INSUFFICIENT",
       "urls": 45,
-      "primaryTagged": 92,
+      "primaryTagged": 87,
       "target": 12,
       "owners": [
         "B06",
@@ -102,8 +102,8 @@
     {
       "id": "D06_RPG_WORLD",
       "status": "INSUFFICIENT",
-      "urls": 44,
-      "primaryTagged": 49,
+      "urls": 43,
+      "primaryTagged": 45,
       "target": 12,
       "owners": [
         "B05",
@@ -246,7 +246,7 @@
       "id": "D19_AGENT_ORCHESTRATION",
       "status": "INSUFFICIENT",
       "urls": 96,
-      "primaryTagged": 149,
+      "primaryTagged": 144,
       "target": 10,
       "owners": [
         "B10",
@@ -268,7 +268,7 @@
       "id": "D21_OBSERVABILITY_WORLD_MODEL",
       "status": "INSUFFICIENT",
       "urls": 102,
-      "primaryTagged": 103,
+      "primaryTagged": 98,
       "target": 8,
       "owners": [
         "A04",
@@ -279,7 +279,7 @@
       "id": "D22_PROTOCOLS_INTEROP",
       "status": "INSUFFICIENT",
       "urls": 81,
-      "primaryTagged": 104,
+      "primaryTagged": 94,
       "target": 10,
       "owners": [
         "A04",
@@ -355,8 +355,8 @@
     {
       "id": "D29_REAL_WORKS_CANON",
       "status": "INSUFFICIENT",
-      "urls": 27,
-      "primaryTagged": 39,
+      "urls": 26,
+      "primaryTagged": 37,
       "target": 8,
       "owners": [
         "B05",
