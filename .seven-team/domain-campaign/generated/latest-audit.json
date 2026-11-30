@@ -40,7 +40,7 @@
       "id": "D01_CHAT_CORE",
       "status": "INSUFFICIENT",
       "urls": 75,
-      "primaryTagged": 83,
+      "primaryTagged": 88,
       "target": 10,
       "owners": [
         "B01",
@@ -51,7 +51,7 @@
       "id": "D02_MEMORY_CONTEXT",
       "status": "INSUFFICIENT",
       "urls": 147,
-      "primaryTagged": 343,
+      "primaryTagged": 348,
       "target": 20,
       "owners": [
         "A06",
@@ -65,8 +65,8 @@
     {
       "id": "D03_TOOLS_CAPABILITY",
       "status": "INSUFFICIENT",
-      "urls": 149,
-      "primaryTagged": 352,
+      "urls": 136,
+      "primaryTagged": 357,
       "target": 20,
       "owners": [
         "A04",
@@ -81,7 +81,7 @@
       "id": "D04_CODING_SYSTEM",
       "status": "INSUFFICIENT",
       "urls": 100,
-      "primaryTagged": 119,
+      "primaryTagged": 124,
       "target": 12,
       "owners": [
         "B06",
@@ -92,7 +92,7 @@
       "id": "D05_SELF_DEVELOPMENT",
       "status": "INSUFFICIENT",
       "urls": 45,
-      "primaryTagged": 87,
+      "primaryTagged": 92,
       "target": 12,
       "owners": [
         "B06",
@@ -102,7 +102,7 @@
     {
       "id": "D06_RPG_WORLD",
       "status": "INSUFFICIENT",
-      "urls": 48,
+      "urls": 44,
       "primaryTagged": 49,
       "target": 12,
       "owners": [
@@ -124,7 +124,7 @@
     {
       "id": "D08_MODEL_ROUTING",
       "status": "INSUFFICIENT",
-      "urls": 51,
+      "urls": 49,
       "primaryTagged": 70,
       "target": 10,
       "owners": [
@@ -135,7 +135,7 @@
     {
       "id": "D09_DEEP_THINK",
       "status": "INSUFFICIENT",
-      "urls": 46,
+      "urls": 42,
       "primaryTagged": 51,
       "target": 10,
       "owners": [
@@ -146,7 +146,7 @@
     {
       "id": "D10_FILES_MULTIMODAL",
       "status": "INSUFFICIENT",
-      "urls": 58,
+      "urls": 44,
       "primaryTagged": 60,
       "target": 8,
       "owners": [
@@ -190,7 +190,7 @@
     {
       "id": "D14_SECURITY_PRIVACY",
       "status": "INSUFFICIENT",
-      "urls": 82,
+      "urls": 69,
       "primaryTagged": 94,
       "target": 12,
       "owners": [
@@ -223,7 +223,7 @@
     {
       "id": "D17_PERFORMANCE_CONCURRENCY",
       "status": "INSUFFICIENT",
-      "urls": 92,
+      "urls": 90,
       "primaryTagged": 85,
       "target": 10,
       "owners": [
@@ -246,7 +246,7 @@
       "id": "D19_AGENT_ORCHESTRATION",
       "status": "INSUFFICIENT",
       "urls": 96,
-      "primaryTagged": 144,
+      "primaryTagged": 149,
       "target": 10,
       "owners": [
         "B10",
@@ -267,8 +267,8 @@
     {
       "id": "D21_OBSERVABILITY_WORLD_MODEL",
       "status": "INSUFFICIENT",
-      "urls": 104,
-      "primaryTagged": 98,
+      "urls": 102,
+      "primaryTagged": 103,
       "target": 8,
       "owners": [
         "A04",
@@ -279,7 +279,7 @@
       "id": "D22_PROTOCOLS_INTEROP",
       "status": "INSUFFICIENT",
       "urls": 81,
-      "primaryTagged": 94,
+      "primaryTagged": 104,
       "target": 10,
       "owners": [
         "A04",
@@ -344,7 +344,7 @@
     {
       "id": "D28_LOCAL_INTELLIGENCE",
       "status": "INSUFFICIENT",
-      "urls": 51,
+      "urls": 49,
       "primaryTagged": 70,
       "target": 8,
       "owners": [
@@ -355,7 +355,7 @@
     {
       "id": "D29_REAL_WORKS_CANON",
       "status": "INSUFFICIENT",
-      "urls": 31,
+      "urls": 27,
       "primaryTagged": 39,
       "target": 8,
       "owners": [
