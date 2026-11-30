@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "lastCompletedCycle": 475,
-  "lastCompletedAt": "2026-11-30T19:12:08.518041+00:00",
+  "lastCompletedCycle": 476,
+  "lastCompletedAt": "2026-11-30T19:35:29.692997+00:00",
   "workBranch": "autoloop/seven-24h-work-v6",
   "productBranch": "seven-remake-v3",
-  "runId": "46482757028",
-  "runNumber": "3397",
+  "runId": "46487927430",
+  "runNumber": "3398",
   "summary": {
-    "cycle": 475,
+    "cycle": 476,
     "featureCandidates": 0,
     "featuresAccepted": 0,
     "fixCandidates": 0,
@@ -51,11 +51,11 @@
       "D29_REAL_WORKS_CANON",
       "D30_AUTONOMOUS_QUALITY"
     ],
-    "head": "17a977715dbddde2abc431dff8ea59c1a993a18a",
+    "head": "0f8db52cac3a16bb7bc4b7729d4194a8f04a207d",
     "autonomy": {
       "schemaVersion": 1,
-      "cycle": 475,
-      "sourceSha": "17a977715dbddde2abc431dff8ea59c1a993a18a",
+      "cycle": 476,
+      "sourceSha": "0f8db52cac3a16bb7bc4b7729d4194a8f04a207d",
       "proof": {
         "deterministicFinalGates": true,
         "apkBuilt": false,
