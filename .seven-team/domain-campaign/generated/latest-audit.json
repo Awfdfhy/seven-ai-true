@@ -40,7 +40,7 @@
       "id": "D01_CHAT_CORE",
       "status": "INSUFFICIENT",
       "urls": 75,
-      "primaryTagged": 83,
+      "primaryTagged": 88,
       "target": 10,
       "owners": [
         "B01",
@@ -51,7 +51,7 @@
       "id": "D02_MEMORY_CONTEXT",
       "status": "INSUFFICIENT",
       "urls": 147,
-      "primaryTagged": 343,
+      "primaryTagged": 348,
       "target": 20,
       "owners": [
         "A06",
@@ -66,7 +66,7 @@
       "id": "D03_TOOLS_CAPABILITY",
       "status": "INSUFFICIENT",
       "urls": 136,
-      "primaryTagged": 352,
+      "primaryTagged": 357,
       "target": 20,
       "owners": [
         "A04",
@@ -81,7 +81,7 @@
       "id": "D04_CODING_SYSTEM",
       "status": "INSUFFICIENT",
       "urls": 100,
-      "primaryTagged": 119,
+      "primaryTagged": 124,
       "target": 12,
       "owners": [
         "B06",
@@ -91,8 +91,8 @@
     {
       "id": "D05_SELF_DEVELOPMENT",
       "status": "INSUFFICIENT",
-      "urls": 47,
-      "primaryTagged": 87,
+      "urls": 45,
+      "primaryTagged": 92,
       "target": 12,
       "owners": [
         "B06",
@@ -113,7 +113,7 @@
     {
       "id": "D07_RESEARCH_WEB",
       "status": "INSUFFICIENT",
-      "urls": 103,
+      "urls": 98,
       "primaryTagged": 101,
       "target": 12,
       "owners": [
@@ -190,7 +190,7 @@
     {
       "id": "D14_SECURITY_PRIVACY",
       "status": "INSUFFICIENT",
-      "urls": 71,
+      "urls": 69,
       "primaryTagged": 94,
       "target": 12,
       "owners": [
@@ -234,7 +234,7 @@
     {
       "id": "D18_TESTING_EVALS",
       "status": "INSUFFICIENT",
-      "urls": 102,
+      "urls": 100,
       "primaryTagged": 138,
       "target": 12,
       "owners": [
@@ -246,7 +246,7 @@
       "id": "D19_AGENT_ORCHESTRATION",
       "status": "INSUFFICIENT",
       "urls": 96,
-      "primaryTagged": 144,
+      "primaryTagged": 149,
       "target": 10,
       "owners": [
         "B10",
@@ -268,7 +268,7 @@
       "id": "D21_OBSERVABILITY_WORLD_MODEL",
       "status": "INSUFFICIENT",
       "urls": 102,
-      "primaryTagged": 98,
+      "primaryTagged": 103,
       "target": 8,
       "owners": [
         "A04",
@@ -279,7 +279,7 @@
       "id": "D22_PROTOCOLS_INTEROP",
       "status": "INSUFFICIENT",
       "urls": 81,
-      "primaryTagged": 94,
+      "primaryTagged": 104,
       "target": 10,
       "owners": [
         "A04",
@@ -355,7 +355,7 @@
     {
       "id": "D29_REAL_WORKS_CANON",
       "status": "INSUFFICIENT",
-      "urls": 32,
+      "urls": 27,
       "primaryTagged": 39,
       "target": 8,
       "owners": [
@@ -366,7 +366,7 @@
     {
       "id": "D30_AUTONOMOUS_QUALITY",
       "status": "INSUFFICIENT",
-      "urls": 109,
+      "urls": 107,
       "primaryTagged": 222,
       "target": 12,
       "owners": [
