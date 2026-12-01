@@ -157,7 +157,7 @@
     {
       "id": "D11_ANDROID_NATIVE",
       "status": "INSUFFICIENT",
-      "urls": 30,
+      "urls": 32,
       "primaryTagged": 46,
       "target": 10,
       "owners": [
@@ -300,7 +300,7 @@
     {
       "id": "D24_RELEASE_APK",
       "status": "INSUFFICIENT",
-      "urls": 106,
+      "urls": 108,
       "primaryTagged": 108,
       "target": 8,
       "owners": [
